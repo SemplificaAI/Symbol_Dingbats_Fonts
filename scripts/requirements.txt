@@ -1,0 +1,10 @@
+# Dependencies for font_builder.py
+# Python >= 3.10 required (uses type union syntax: X | Y)
+
+fonttools>=4.28.0
+
+# All other imports (copy, json, pathlib, io) are Python standard library.
+
+# Optional: install fonttools with extra compression support
+# fonttools[woff]    — adds brotli/zopfli for WOFF2 output (not needed for TTF)
+# fonttools[ufo]     — adds ufoLib2 for UFO source support (not needed here)
